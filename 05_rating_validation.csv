@@ -1,0 +1,4 @@
+model,MAE,RMSE,n
+Global mean,0.7555,0.96,3025
+"User+item bias (λi=10, λu=10)",0.7154,0.9222,3025
+"Biased MF (f=8, reg=0.2)",0.7088,0.9199,3025

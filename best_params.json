@@ -1,0 +1,30 @@
+{
+  "name_weight": 1.0,
+  "knn": {
+    "k": 50,
+    "shrink": 10.0,
+    "min_rating": 1
+  },
+  "svd": {
+    "n_factors": 32,
+    "alpha": 0.0,
+    "min_rating": 1
+  },
+  "hybrid": {
+    "w_pop": 0.5,
+    "w_con": 1.0,
+    "w_knn": 1.0,
+    "w_svd": 0.5,
+    "tau": 20.0
+  },
+  "mf": {
+    "n_factors": 8,
+    "reg": 0.2,
+    "lr": 0.01,
+    "n_epochs": 40
+  },
+  "bias": {
+    "lam_i": 10,
+    "lam_u": 10
+  }
+}

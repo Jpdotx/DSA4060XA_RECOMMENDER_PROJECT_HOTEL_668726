@@ -1,0 +1,827 @@
+{
+ "n_test_users": 2404,
+ "dest": [
+  {
+   "model": "Random",
+   "Precision@5": 0.00391,
+   "Recall@5": 0.01955,
+   "NDCG@5": 0.01197,
+   "Precision@10": 0.00358,
+   "Recall@10": 0.03577,
+   "NDCG@10": 0.01704,
+   "MRR": 0.02243,
+   "Coverage": 0.98984,
+   "Novelty": 12.27755,
+   "Diversity(ILD)": 0.51752,
+   "AvgPopPercentile": 0.51405,
+   "ShareTop10%Pop": 0.11735,
+   "Gini": 0.27125
+  },
+  {
+   "model": "Popularity (baseline)",
+   "Precision@5": 0.01082,
+   "Recall@5": 0.05408,
+   "NDCG@5": 0.03249,
+   "Precision@10": 0.00982,
+   "Recall@10": 0.09817,
+   "NDCG@10": 0.04658,
+   "MRR": 0.04526,
+   "Coverage": 0.04154,
+   "Novelty": 10.56045,
+   "Diversity(ILD)": 0.45339,
+   "AvgPopPercentile": 0.97543,
+   "ShareTop10%Pop": 1.0,
+   "Gini": 0.97367
+  },
+  {
+   "model": "Top-rated (Bayesian)",
+   "Precision@5": 0.00965,
+   "Recall@5": 0.04825,
+   "NDCG@5": 0.02922,
+   "Precision@10": 0.00844,
+   "Recall@10": 0.08444,
+   "NDCG@10": 0.04075,
+   "MRR": 0.04017,
+   "Coverage": 0.03951,
+   "Novelty": 11.34378,
+   "Diversity(ILD)": 0.31384,
+   "AvgPopPercentile": 0.85297,
+   "ShareTop10%Pop": 0.45765,
+   "Gini": 0.97539
+  },
+  {
+   "model": "Content-based",
+   "Precision@5": 0.00832,
+   "Recall@5": 0.0416,
+   "NDCG@5": 0.0269,
+   "Precision@10": 0.00761,
+   "Recall@10": 0.07612,
+   "NDCG@10": 0.03787,
+   "MRR": 0.04047,
+   "Coverage": 0.75864,
+   "Novelty": 12.2293,
+   "Diversity(ILD)": 0.10775,
+   "AvgPopPercentile": 0.5352,
+   "ShareTop10%Pop": 0.12666,
+   "Gini": 0.62738
+  },
+  {
+   "model": "Item-kNN CF",
+   "Precision@5": 0.00691,
+   "Recall@5": 0.03453,
+   "NDCG@5": 0.02238,
+   "Precision@10": 0.00549,
+   "Recall@10": 0.05491,
+   "NDCG@10": 0.02894,
+   "MRR": 0.03188,
+   "Coverage": 0.9842,
+   "Novelty": 12.1525,
+   "Diversity(ILD)": 0.51201,
+   "AvgPopPercentile": 0.55925,
+   "ShareTop10%Pop": 0.15611,
+   "Gini": 0.3047
+  },
+  {
+   "model": "SVD (latent factors)",
+   "Precision@5": 0.00632,
+   "Recall@5": 0.03161,
+   "NDCG@5": 0.01892,
+   "Precision@10": 0.0062,
+   "Recall@10": 0.06198,
+   "NDCG@10": 0.02853,
+   "MRR": 0.03129,
+   "Coverage": 0.39761,
+   "Novelty": 11.37064,
+   "Diversity(ILD)": 0.49824,
+   "AvgPopPercentile": 0.80541,
+   "ShareTop10%Pop": 0.51319,
+   "Gini": 0.84587
+  },
+  {
+   "model": "Hybrid (adaptive)",
+   "Precision@5": 0.01206,
+   "Recall@5": 0.06032,
+   "NDCG@5": 0.0372,
+   "Precision@10": 0.00986,
+   "Recall@10": 0.09859,
+   "NDCG@10": 0.0494,
+   "MRR": 0.04986,
+   "Coverage": 0.4895,
+   "Novelty": 11.01482,
+   "Diversity(ILD)": 0.2917,
+   "AvgPopPercentile": 0.8871,
+   "ShareTop10%Pop": 0.69176,
+   "Gini": 0.86331
+  }
+ ],
+ "glob": [
+  {
+   "model": "Random",
+   "Precision@5": 8e-05,
+   "Recall@5": 0.00042,
+   "NDCG@5": 0.00021,
+   "Precision@10": 8e-05,
+   "Recall@10": 0.00083,
+   "NDCG@10": 0.00034,
+   "MRR": 0.00159,
+   "Coverage": 0.99548,
+   "Novelty": 12.3218,
+   "Diversity(ILD)": 0.53244,
+   "AvgPopPercentile": 0.49731,
+   "ShareTop10%Pop": 0.10379,
+   "Gini": 0.24044
+  },
+  {
+   "model": "Popularity (baseline)",
+   "Precision@5": 0.0015,
+   "Recall@5": 0.00749,
+   "NDCG@5": 0.00463,
+   "Precision@10": 0.00121,
+   "Recall@10": 0.01206,
+   "NDCG@10": 0.00609,
+   "MRR": 0.00708,
+   "Coverage": 0.00271,
+   "Novelty": 9.7977,
+   "Diversity(ILD)": 0.63265,
+   "AvgPopPercentile": 0.99897,
+   "ShareTop10%Pop": 1.0,
+   "Gini": 0.99771
+  },
+  {
+   "model": "Top-rated (Bayesian)",
+   "Precision@5": 0.00075,
+   "Recall@5": 0.00374,
+   "NDCG@5": 0.00186,
+   "Precision@10": 0.00087,
+   "Recall@10": 0.00874,
+   "NDCG@10": 0.00344,
+   "MRR": 0.00438,
+   "Coverage": 0.00248,
+   "Novelty": 10.9596,
+   "Diversity(ILD)": 0.2031,
+   "AvgPopPercentile": 0.9518,
+   "ShareTop10%Pop": 1.0,
+   "Gini": 0.99774
+  },
+  {
+   "model": "Content-based",
+   "Precision@5": 0.00067,
+   "Recall@5": 0.00333,
+   "NDCG@5": 0.00177,
+   "Precision@10": 0.00116,
+   "Recall@10": 0.01165,
+   "NDCG@10": 0.00449,
+   "MRR": 0.00502,
+   "Coverage": 0.83382,
+   "Novelty": 12.1736,
+   "Diversity(ILD)": 0.04864,
+   "AvgPopPercentile": 0.55478,
+   "ShareTop10%Pop": 0.14567,
+   "Gini": 0.5761
+  },
+  {
+   "model": "Item-kNN CF",
+   "Precision@5": 0.00125,
+   "Recall@5": 0.00624,
+   "NDCG@5": 0.00399,
+   "Precision@10": 0.00104,
+   "Recall@10": 0.0104,
+   "NDCG@10": 0.00531,
+   "MRR": 0.00599,
+   "Coverage": 0.97358,
+   "Novelty": 12.35322,
+   "Diversity(ILD)": 0.51788,
+   "AvgPopPercentile": 0.48436,
+   "ShareTop10%Pop": 0.08062,
+   "Gini": 0.37752
+  },
+  {
+   "model": "SVD (latent factors)",
+   "Precision@5": 0.001,
+   "Recall@5": 0.00499,
+   "NDCG@5": 0.00266,
+   "Precision@10": 0.00083,
+   "Recall@10": 0.00832,
+   "NDCG@10": 0.00373,
+   "MRR": 0.00447,
+   "Coverage": 0.08986,
+   "Novelty": 10.67066,
+   "Diversity(ILD)": 0.4765,
+   "AvgPopPercentile": 0.96013,
+   "ShareTop10%Pop": 0.89971,
+   "Gini": 0.97198
+  },
+  {
+   "model": "Hybrid (adaptive)",
+   "Precision@5": 0.00191,
+   "Recall@5": 0.00957,
+   "NDCG@5": 0.00613,
+   "Precision@10": 0.00154,
+   "Recall@10": 0.01539,
+   "NDCG@10": 0.00802,
+   "MRR": 0.00934,
+   "Coverage": 0.32965,
+   "Novelty": 10.26127,
+   "Diversity(ILD)": 0.4019,
+   "AvgPopPercentile": 0.9663,
+   "ShareTop10%Pop": 0.92579,
+   "Gini": 0.96222
+  }
+ ],
+ "personalisation": [
+  {
+   "model": "Random",
+   "inter_user_distance": 0.97792,
+   "tier_match": 0.25875
+  },
+  {
+   "model": "Popularity (baseline)",
+   "inter_user_distance": 0.12471,
+   "tier_match": 0.26407
+  },
+  {
+   "model": "Content-based",
+   "inter_user_distance": 0.93626,
+   "tier_match": 0.5508
+  },
+  {
+   "model": "Item-kNN CF",
+   "inter_user_distance": 0.97699,
+   "tier_match": 0.2798
+  },
+  {
+   "model": "SVD (latent factors)",
+   "inter_user_distance": 0.86225,
+   "tier_match": 0.2737
+  },
+  {
+   "model": "Hybrid (adaptive)",
+   "inter_user_distance": 0.79101,
+   "tier_match": 0.43343
+  }
+ ],
+ "ci": {
+  "Random": {
+   "ndcg": [
+    0.017042054997614797,
+    0.013225808244055061,
+    0.020983320351097904
+   ],
+   "hit": [
+    0.03577371048252912,
+    0.02870216306156406,
+    0.04367720465890183
+   ]
+  },
+  "Popularity (baseline)": {
+   "ndcg": [
+    0.04657744188875877,
+    0.04018547889547982,
+    0.05258251258998298
+   ],
+   "hit": [
+    0.09816971713810316,
+    0.08610648918469219,
+    0.10981697171381032
+   ]
+  },
+  "Top-rated (Bayesian)": {
+   "ndcg": [
+    0.0407484346559579,
+    0.034687551380104015,
+    0.047064121968347236
+   ],
+   "hit": [
+    0.08444259567387687,
+    0.07320091514143096,
+    0.09650582362728785
+   ]
+  },
+  "Content-based": {
+   "ndcg": [
+    0.0378679060923827,
+    0.032130427871154485,
+    0.04350262087939332
+   ],
+   "hit": [
+    0.07612312811980033,
+    0.06571339434276206,
+    0.08693843594009984
+   ]
+  },
+  "Item-kNN CF": {
+   "ndcg": [
+    0.028939657473464258,
+    0.023767016687069705,
+    0.03441241437699497
+   ],
+   "hit": [
+    0.05490848585690516,
+    0.045757071547420966,
+    0.06447587354409318
+   ]
+  },
+  "SVD (latent factors)": {
+   "ndcg": [
+    0.02853041568710434,
+    0.023812662420549854,
+    0.03341760436985873
+   ],
+   "hit": [
+    0.06198003327787022,
+    0.052828618968386025,
+    0.07113144758735442
+   ]
+  },
+  "Hybrid (adaptive)": {
+   "ndcg": [
+    0.049401638649391205,
+    0.04292400565619749,
+    0.055968600772822105
+   ],
+   "hit": [
+    0.09858569051580698,
+    0.08652246256239601,
+    0.11064891846921797
+   ]
+  }
+ },
+ "paired": [
+  {
+   "comparison": "Hybrid (adaptive) - Popularity (baseline)",
+   "dNDCG@10": 0.00282,
+   "CI NDCG": "[-0.0032, 0.0090]",
+   "P(better) NDCG": 0.8115,
+   "dHit@10": 0.00042,
+   "CI Hit": "[-0.0112, 0.0125]",
+   "P(better) Hit": 0.5245
+  },
+  {
+   "comparison": "Content-based - Popularity (baseline)",
+   "dNDCG@10": -0.00871,
+   "CI NDCG": "[-0.0172, -0.0002]",
+   "P(better) NDCG": 0.022,
+   "dHit@10": -0.02205,
+   "CI Hit": "[-0.0383, -0.0067]",
+   "P(better) Hit": 0.0045
+  },
+  {
+   "comparison": "SVD (latent factors) - Popularity (baseline)",
+   "dNDCG@10": -0.01805,
+   "CI NDCG": "[-0.0250, -0.0107]",
+   "P(better) NDCG": 0.0,
+   "dHit@10": -0.03619,
+   "CI Hit": "[-0.0491, -0.0229]",
+   "P(better) Hit": 0.0
+  },
+  {
+   "comparison": "Item-kNN CF - Popularity (baseline)",
+   "dNDCG@10": -0.01764,
+   "CI NDCG": "[-0.0254, -0.0092]",
+   "P(better) NDCG": 0.0,
+   "dHit@10": -0.04326,
+   "CI Hit": "[-0.0574, -0.0291]",
+   "P(better) Hit": 0.0
+  },
+  {
+   "comparison": "Hybrid (adaptive) - Content-based",
+   "dNDCG@10": 0.01153,
+   "CI NDCG": "[0.0047, 0.0186]",
+   "P(better) NDCG": 0.999,
+   "dHit@10": 0.02246,
+   "CI Hit": "[0.0100, 0.0354]",
+   "P(better) Hit": 0.999
+  },
+  {
+   "comparison": "Hybrid (adaptive) - SVD (latent factors)",
+   "dNDCG@10": 0.02087,
+   "CI NDCG": "[0.0139, 0.0278]",
+   "P(better) NDCG": 1.0,
+   "dHit@10": 0.03661,
+   "CI Hit": "[0.0233, 0.0499]",
+   "P(better) Hit": 1.0
+  },
+  {
+   "comparison": "Popularity (baseline) - Random",
+   "dNDCG@10": 0.02954,
+   "CI NDCG": "[0.0222, 0.0367]",
+   "P(better) NDCG": 1.0,
+   "dHit@10": 0.0624,
+   "CI Hit": "[0.0487, 0.0757]",
+   "P(better) Hit": 1.0
+  }
+ ],
+ "seg": [
+  {
+   "segment": "2 hotels",
+   "n_users": 1565,
+   "Popularity NDCG": 0.04417,
+   "Popularity Hit@10": 0.09393,
+   "Content NDCG": 0.03967,
+   "Content Hit@10": 0.07796,
+   "SVD NDCG": 0.0256,
+   "SVD Hit@10": 0.05751,
+   "Hybrid NDCG": 0.05078,
+   "Hybrid Hit@10": 0.10351,
+   "group": "history length"
+  },
+  {
+   "segment": "3 hotels",
+   "n_users": 455,
+   "Popularity NDCG": 0.05184,
+   "Popularity Hit@10": 0.0989,
+   "Content NDCG": 0.03234,
+   "Content Hit@10": 0.06813,
+   "SVD NDCG": 0.03958,
+   "SVD Hit@10": 0.07912,
+   "Hybrid NDCG": 0.04697,
+   "Hybrid Hit@10": 0.08791,
+   "group": "history length"
+  },
+  {
+   "segment": "4+ hotels",
+   "n_users": 384,
+   "Popularity NDCG": 0.05016,
+   "Popularity Hit@10": 0.11458,
+   "Content NDCG": 0.03707,
+   "Content Hit@10": 0.07812,
+   "SVD NDCG": 0.02737,
+   "SVD Hit@10": 0.0599,
+   "Hybrid NDCG": 0.04667,
+   "Hybrid Hit@10": 0.09115,
+   "group": "history length"
+  },
+  {
+   "segment": "new destination",
+   "n_users": 1535,
+   "Popularity NDCG": 0.04956,
+   "Popularity Hit@10": 0.10358,
+   "Content NDCG": 0.03781,
+   "Content Hit@10": 0.07752,
+   "SVD NDCG": 0.02941,
+   "SVD Hit@10": 0.06384,
+   "Hybrid NDCG": 0.05325,
+   "Hybrid Hit@10": 0.10945,
+   "group": "destination"
+  },
+  {
+   "segment": "destination seen before",
+   "n_users": 869,
+   "Popularity NDCG": 0.04131,
+   "Popularity Hit@10": 0.08861,
+   "Content NDCG": 0.03798,
+   "Content Hit@10": 0.07365,
+   "SVD NDCG": 0.02698,
+   "SVD Hit@10": 0.05869,
+   "Hybrid NDCG": 0.04261,
+   "Hybrid Hit@10": 0.0794,
+   "group": "destination"
+  },
+  {
+   "segment": "hotel has history",
+   "n_users": 2400,
+   "Popularity NDCG": 0.04666,
+   "Popularity Hit@10": 0.09833,
+   "Content NDCG": 0.03793,
+   "Content Hit@10": 0.07625,
+   "SVD NDCG": 0.02858,
+   "SVD Hit@10": 0.06208,
+   "Hybrid NDCG": 0.04948,
+   "Hybrid Hit@10": 0.09875,
+   "group": "hotel cold start"
+  },
+  {
+   "segment": "cold hotel (no reviews yet)",
+   "n_users": 4,
+   "Popularity NDCG": 0.0,
+   "Popularity Hit@10": 0.0,
+   "Content NDCG": 0.0,
+   "Content Hit@10": 0.0,
+   "SVD NDCG": 0.0,
+   "SVD Hit@10": 0.0,
+   "Hybrid NDCG": 0.0,
+   "Hybrid Hit@10": 0.0,
+   "group": "hotel cold start"
+  },
+  {
+   "segment": "Budget",
+   "n_users": 389,
+   "Popularity NDCG": 0.04436,
+   "Popularity Hit@10": 0.08483,
+   "Content NDCG": 0.03645,
+   "Content Hit@10": 0.08226,
+   "SVD NDCG": 0.02835,
+   "SVD Hit@10": 0.05141,
+   "Hybrid NDCG": 0.05097,
+   "Hybrid Hit@10": 0.10026,
+   "group": "usual tier"
+  },
+  {
+   "segment": "Mid-range",
+   "n_users": 759,
+   "Popularity NDCG": 0.03795,
+   "Popularity Hit@10": 0.07905,
+   "Content NDCG": 0.03111,
+   "Content Hit@10": 0.06061,
+   "SVD NDCG": 0.02646,
+   "SVD Hit@10": 0.05797,
+   "Hybrid NDCG": 0.04072,
+   "Hybrid Hit@10": 0.08564,
+   "group": "usual tier"
+  },
+  {
+   "segment": "Upscale",
+   "n_users": 667,
+   "Popularity NDCG": 0.04171,
+   "Popularity Hit@10": 0.08696,
+   "Content NDCG": 0.02815,
+   "Content Hit@10": 0.06147,
+   "SVD NDCG": 0.02632,
+   "SVD Hit@10": 0.06297,
+   "Hybrid NDCG": 0.03859,
+   "Hybrid Hit@10": 0.07646,
+   "group": "usual tier"
+  },
+  {
+   "segment": "Luxury",
+   "n_users": 512,
+   "Popularity NDCG": 0.06766,
+   "Popularity Hit@10": 0.14844,
+   "Content NDCG": 0.06657,
+   "Content Hit@10": 0.12305,
+   "SVD NDCG": 0.03614,
+   "SVD Hit@10": 0.07812,
+   "Hybrid NDCG": 0.0805,
+   "Hybrid Hit@10": 0.1543,
+   "group": "usual tier"
+  }
+ ],
+ "exposure": [
+  {
+   "source": "Catalogue (all hotels)",
+   "Budget": 0.2495,
+   "Mid-range": 0.3502,
+   "Upscale": 0.249,
+   "Luxury": 0.1513,
+   "head (top 10% popular)": 0.1039,
+   "torso": 0.3294,
+   "tail (bottom 50%)": 0.5667
+  },
+  {
+   "source": "Hotels travellers chose next",
+   "Budget": 0.1597,
+   "Mid-range": 0.3045,
+   "Upscale": 0.2866,
+   "Luxury": 0.2492,
+   "head (top 10% popular)": 0.245,
+   "torso": 0.4039,
+   "tail (bottom 50%)": 0.3511
+  },
+  {
+   "source": "Top-10 of Popularity",
+   "Budget": 0.0623,
+   "Mid-range": 0.2704,
+   "Upscale": 0.3502,
+   "Luxury": 0.3171,
+   "head (top 10% popular)": 1.0,
+   "torso": 0.0,
+   "tail (bottom 50%)": 0.0
+  },
+  {
+   "source": "Top-10 of Content-based",
+   "Budget": 0.1404,
+   "Mid-range": 0.3146,
+   "Upscale": 0.3083,
+   "Luxury": 0.2366,
+   "head (top 10% popular)": 0.1267,
+   "torso": 0.3634,
+   "tail (bottom 50%)": 0.5099
+  },
+  {
+   "source": "Top-10 of SVD",
+   "Budget": 0.1337,
+   "Mid-range": 0.3215,
+   "Upscale": 0.294,
+   "Luxury": 0.2507,
+   "head (top 10% popular)": 0.5132,
+   "torso": 0.333,
+   "tail (bottom 50%)": 0.1538
+  },
+  {
+   "source": "Top-10 of Hybrid",
+   "Budget": 0.1077,
+   "Mid-range": 0.3184,
+   "Upscale": 0.3276,
+   "Luxury": 0.2463,
+   "head (top 10% popular)": 0.6918,
+   "torso": 0.2522,
+   "tail (bottom 50%)": 0.056
+  }
+ ],
+ "ablation_hybrid": [
+  {
+   "configuration": "Full hybrid",
+   "NDCG@10": 0.0494,
+   "Recall@10": 0.09859,
+   "change vs full": 0.0,
+   "95% CI of change": "[0.0000, 0.0000]"
+  },
+  {
+   "configuration": "without popularity",
+   "NDCG@10": 0.04083,
+   "Recall@10": 0.07571,
+   "change vs full": -0.00857,
+   "95% CI of change": "[-0.0150, -0.0022]"
+  },
+  {
+   "configuration": "without content",
+   "NDCG@10": 0.04619,
+   "Recall@10": 0.09817,
+   "change vs full": -0.00321,
+   "95% CI of change": "[-0.0088, 0.0024]"
+  },
+  {
+   "configuration": "without item-kNN",
+   "NDCG@10": 0.04899,
+   "Recall@10": 0.09734,
+   "change vs full": -0.00041,
+   "95% CI of change": "[-0.0028, 0.0019]"
+  },
+  {
+   "configuration": "without SVD",
+   "NDCG@10": 0.05137,
+   "Recall@10": 0.09859,
+   "change vs full": 0.00197,
+   "95% CI of change": "[0.0002, 0.0037]"
+  },
+  {
+   "configuration": "popularity + content only",
+   "NDCG@10": 0.05144,
+   "Recall@10": 0.099,
+   "change vs full": 0.00204,
+   "95% CI of change": "[-0.0012, 0.0049]"
+  },
+  {
+   "configuration": "collaborative only (kNN+SVD)",
+   "NDCG@10": 0.03343,
+   "Recall@10": 0.0678,
+   "change vs full": -0.01597,
+   "95% CI of change": "[-0.0227, -0.0092]"
+  }
+ ],
+ "ablation_content": [
+  {
+   "features": "price",
+   "Recall@10": 0.05116,
+   "NDCG@10": 0.02387,
+   "Diversity(ILD)": 0.00184
+  },
+  {
+   "features": "stars",
+   "Recall@10": 0.03577,
+   "NDCG@10": 0.01598,
+   "Diversity(ILD)": 0.01301
+  },
+  {
+   "features": "amenities",
+   "Recall@10": 0.04493,
+   "NDCG@10": 0.0211,
+   "Diversity(ILD)": 0.06776
+  },
+  {
+   "features": "name keywords",
+   "Recall@10": 0.06364,
+   "NDCG@10": 0.03302,
+   "Diversity(ILD)": 0.73122
+  },
+  {
+   "features": "price + stars + amenities",
+   "Recall@10": 0.06988,
+   "NDCG@10": 0.03291,
+   "Diversity(ILD)": 0.0621
+  },
+  {
+   "features": "price + stars + amenities + name keywords",
+   "Recall@10": 0.07612,
+   "NDCG@10": 0.03787,
+   "Diversity(ILD)": 0.10775
+  }
+ ],
+ "rating": [
+  {
+   "model": "Global mean",
+   "MAE": 0.80137,
+   "MAE 95% CI": "[0.779, 0.825]",
+   "RMSE": 1.02285,
+   "RMSE 95% CI": "[0.989, 1.057]",
+   "n": 3025
+  },
+  {
+   "model": "User+item bias",
+   "MAE": 0.7396,
+   "MAE 95% CI": "[0.719, 0.761]",
+   "RMSE": 0.95847,
+   "RMSE 95% CI": "[0.928, 0.989]",
+   "n": 3025
+  },
+  {
+   "model": "Biased MF (SGD)",
+   "MAE": 0.72461,
+   "MAE 95% CI": "[0.703, 0.748]",
+   "RMSE": 0.9484,
+   "RMSE 95% CI": "[0.917, 0.982]",
+   "n": 3025
+  }
+ ],
+ "cold_sim": [
+  {
+   "model": "Random",
+   "Hit@10": 0.02752,
+   "NDCG@10": 0.01225,
+   "n": 218
+  },
+  {
+   "model": "Popularity (baseline)",
+   "Hit@10": 0.0,
+   "NDCG@10": 0.0,
+   "n": 218
+  },
+  {
+   "model": "Content-based",
+   "Hit@10": 0.09174,
+   "NDCG@10": 0.0461,
+   "n": 218
+  },
+  {
+   "model": "Item-kNN CF",
+   "Hit@10": 0.0367,
+   "NDCG@10": 0.01472,
+   "n": 218
+  },
+  {
+   "model": "SVD (latent factors)",
+   "Hit@10": 0.0,
+   "NDCG@10": 0.0,
+   "n": 218
+  },
+  {
+   "model": "Hybrid (adaptive)",
+   "Hit@10": 0.00459,
+   "NDCG@10": 0.00229,
+   "n": 218
+  },
+  {
+   "model": "Hybrid + cold-start prior",
+   "Hit@10": 0.02294,
+   "NDCG@10": 0.01161,
+   "n": 218
+  }
+ ],
+ "cold_prior_test": {
+  "ndcg": 0.04951587739531306,
+  "hit": 0.09900166389351081,
+  "diff": 0.00011423874592185537,
+  "lo": -1.8013578770899627e-05,
+  "hi": 0.00036072981653646573,
+  "coverage": 0.4883720930232558
+ },
+ "segments_n": {
+  "hist": [
+   1565,
+   455,
+   384
+  ],
+  "cold": 4,
+  "seen": 869
+ },
+ "params": {
+  "name_weight": 1.0,
+  "knn": {
+   "k": 50,
+   "shrink": 10.0,
+   "min_rating": 1
+  },
+  "svd": {
+   "n_factors": 32,
+   "alpha": 0.0,
+   "min_rating": 1
+  },
+  "hybrid": {
+   "w_pop": 0.5,
+   "w_con": 1.0,
+   "w_knn": 1.0,
+   "w_svd": 0.5,
+   "tau": 20.0
+  },
+  "mf": {
+   "n_factors": 8,
+   "reg": 0.2,
+   "lr": 0.01,
+   "n_epochs": 40
+  },
+  "bias": {
+   "lam_i": 10,
+   "lam_u": 10
+  }
+ }
+}

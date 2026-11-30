@@ -1,0 +1,4 @@
+model,Precision@10,Recall@10,NDCG@10,MRR,Coverage,Novelty,Diversity(ILD),AvgPopPercentile
+Popularity (baseline),0.0089,0.0888,0.0424,0.0433,0.0427,10.5924,0.4406,0.9751
+Content-based,0.007,0.0697,0.0337,0.0365,0.8207,12.2649,0.116,0.52
+Item-kNN CF,0.0048,0.0481,0.0248,0.0281,0.9905,12.2199,0.5147,0.5332

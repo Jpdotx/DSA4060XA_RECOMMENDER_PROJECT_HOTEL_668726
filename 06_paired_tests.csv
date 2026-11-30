@@ -1,0 +1,8 @@
+comparison,dNDCG@10,CI NDCG,P(better) NDCG,dHit@10,CI Hit,P(better) Hit
+Hybrid (adaptive) - Popularity (baseline),0.0028,"[-0.0032, 0.0090]",0.8115,0.0004,"[-0.0112, 0.0125]",0.5245
+Content-based - Popularity (baseline),-0.0087,"[-0.0172, -0.0002]",0.022,-0.022,"[-0.0383, -0.0067]",0.0045
+SVD (latent factors) - Popularity (baseline),-0.018,"[-0.0250, -0.0107]",0.0,-0.0362,"[-0.0491, -0.0229]",0.0
+Item-kNN CF - Popularity (baseline),-0.0176,"[-0.0254, -0.0092]",0.0,-0.0433,"[-0.0574, -0.0291]",0.0
+Hybrid (adaptive) - Content-based,0.0115,"[0.0047, 0.0186]",0.999,0.0225,"[0.0100, 0.0354]",0.999
+Hybrid (adaptive) - SVD (latent factors),0.0209,"[0.0139, 0.0278]",1.0,0.0366,"[0.0233, 0.0499]",1.0
+Popularity (baseline) - Random,0.0295,"[0.0222, 0.0367]",1.0,0.0624,"[0.0487, 0.0757]",1.0

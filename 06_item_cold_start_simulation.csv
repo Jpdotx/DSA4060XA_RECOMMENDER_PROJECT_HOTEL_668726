@@ -1,0 +1,8 @@
+model,Hit@10,NDCG@10,n
+Random,0.0275,0.0122,218
+Popularity (baseline),0.0,0.0,218
+Content-based,0.0917,0.0461,218
+Item-kNN CF,0.0367,0.0147,218
+SVD (latent factors),0.0,0.0,218
+Hybrid (adaptive),0.0046,0.0023,218
+Hybrid + cold-start prior,0.0229,0.0116,218

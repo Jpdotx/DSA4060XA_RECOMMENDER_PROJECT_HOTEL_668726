@@ -1,0 +1,12 @@
+segment,n_users,Popularity NDCG,Popularity Hit@10,Content NDCG,Content Hit@10,SVD NDCG,SVD Hit@10,Hybrid NDCG,Hybrid Hit@10,group
+2 hotels,1565,0.0442,0.0939,0.0397,0.078,0.0256,0.0575,0.0508,0.1035,history length
+3 hotels,455,0.0518,0.0989,0.0323,0.0681,0.0396,0.0791,0.047,0.0879,history length
+4+ hotels,384,0.0502,0.1146,0.0371,0.0781,0.0274,0.0599,0.0467,0.0911,history length
+new destination,1535,0.0496,0.1036,0.0378,0.0775,0.0294,0.0638,0.0532,0.1094,destination
+destination seen before,869,0.0413,0.0886,0.038,0.0736,0.027,0.0587,0.0426,0.0794,destination
+hotel has history,2400,0.0467,0.0983,0.0379,0.0762,0.0286,0.0621,0.0495,0.0988,hotel cold start
+cold hotel (no reviews yet),4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,hotel cold start
+Budget,389,0.0444,0.0848,0.0364,0.0823,0.0283,0.0514,0.051,0.1003,usual tier
+Mid-range,759,0.0379,0.0791,0.0311,0.0606,0.0265,0.058,0.0407,0.0856,usual tier
+Upscale,667,0.0417,0.087,0.0281,0.0615,0.0263,0.063,0.0386,0.0765,usual tier
+Luxury,512,0.0677,0.1484,0.0666,0.123,0.0361,0.0781,0.0805,0.1543,usual tier

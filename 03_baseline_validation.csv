@@ -1,0 +1,7 @@
+model,protocol,Precision@10,Recall@10,NDCG@10,MRR,Coverage,Novelty,AvgPopPercentile,n_users
+Random,destination,0.0038,0.0377,0.0172,0.0221,0.9937,12.2941,0.5085,2411
+Random,global,0.0002,0.0017,0.0007,0.0017,0.9953,12.3215,0.4982,2411
+Popularity,destination,0.0089,0.0888,0.0424,0.0433,0.0427,10.5924,0.9751,2411
+Popularity,global,0.0009,0.0087,0.0035,0.0047,0.0027,9.7936,0.999,2411
+Top-rated (Bayesian),destination,0.0065,0.0647,0.0297,0.0322,0.0384,11.3671,0.8472,2411
+Top-rated (Bayesian),global,0.0004,0.0041,0.0023,0.004,0.0027,11.0052,0.9484,2411

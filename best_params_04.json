@@ -1,0 +1,8 @@
+{
+  "name_weight": 1.0,
+  "knn": {
+    "k": 50,
+    "shrink": 10.0,
+    "min_rating": 1
+  }
+}

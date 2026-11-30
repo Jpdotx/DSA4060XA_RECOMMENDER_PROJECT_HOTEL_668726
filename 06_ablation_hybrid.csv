@@ -1,0 +1,8 @@
+configuration,NDCG@10,Recall@10,change vs full,95% CI of change
+Full hybrid,0.0494,0.0986,0.0,"[0.0000, 0.0000]"
+without popularity,0.0408,0.0757,-0.0086,"[-0.0150, -0.0022]"
+without content,0.0462,0.0982,-0.0032,"[-0.0088, 0.0024]"
+without item-kNN,0.049,0.0973,-0.0004,"[-0.0028, 0.0019]"
+without SVD,0.0514,0.0986,0.002,"[0.0002, 0.0037]"
+popularity + content only,0.0514,0.099,0.002,"[-0.0012, 0.0049]"
+collaborative only (kNN+SVD),0.0334,0.0678,-0.016,"[-0.0227, -0.0092]"

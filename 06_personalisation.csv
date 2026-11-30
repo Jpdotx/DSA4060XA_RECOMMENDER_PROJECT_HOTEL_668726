@@ -1,0 +1,7 @@
+model,inter_user_distance,tier_match
+Random,0.9779,0.2587
+Popularity (baseline),0.1247,0.2641
+Content-based,0.9363,0.5508
+Item-kNN CF,0.977,0.2798
+SVD (latent factors),0.8623,0.2737
+Hybrid (adaptive),0.791,0.4334
